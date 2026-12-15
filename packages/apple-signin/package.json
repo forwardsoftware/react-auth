@@ -60,7 +60,7 @@
     "@types/node": "^26.6.12",
     "@types/react": "catalog:",
     "@vitejs/plugin-react": "catalog:",
-    "expo-modules-core": "^59.0.0",
+    "expo-modules-core": "^59.0.1",
     "jsdom": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
