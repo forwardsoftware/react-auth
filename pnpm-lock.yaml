@@ -275,8 +275,8 @@ importers:
         specifier: 'catalog:'
         version: 6.3.1(vite@8.4.2(@types/node@26.6.12)(terser@5.51.4))
       expo-modules-core:
-        specifier: ^59.0.0
-        version: 59.0.0(react-native@0.89.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
+        specifier: ^59.0.1
+        version: 59.0.1(react-native@0.89.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
       jsdom:
         specifier: 'catalog:'
         version: 31.2.0
@@ -309,7 +309,7 @@ importers:
     dependencies:
       expo-modules-core:
         specifier: '>=2.0.0'
-        version: 59.0.0(react-native@0.89.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
+        version: 59.0.1(react-native@0.89.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
       react-native:
         specifier: '>=0.73.0'
         version: 0.89.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1)
@@ -1200,8 +1200,8 @@ packages:
     resolution: {integrity: sha512-KfYbmpRm0VbLjEvVa9yGwCi9GI34xvi7A/HXYWQO65CSD2u3MczUJSuwXKFIxlGsgBQizV9q5J9NHj4VG0n+pA==}
     engines: {node: '>=12.0.0'}
 
-  expo-modules-core@59.0.0:
-    resolution: {integrity: sha512-HqksDjETH08D2MmYlOtlJ3BviufJe9PTYrCxjWR9BRjfZWNXdxuTdoNVd1OfMpDG3TunwuwmpoQc1nvR3r1YBg==}
+  expo-modules-core@59.0.1:
+    resolution: {integrity: sha512-LfZVtu3hkFPoseZnEf6PxX+ISVKtO2m71c+OyWa4fa9eC+2GsB2DMYIRftaqeZwM6N/rLM4E21H/KrtDog1Aeg==}
     peerDependencies:
       react: '*'
       react-native: '*'
@@ -1210,8 +1210,8 @@ packages:
       react-native-worklets:
         optional: true
 
-  expo-modules-jsi@59.0.0:
-    resolution: {integrity: sha512-WMgeZH2/rGtAFTjTVCIxxKaToB728W+TfYL4JbVB2DD2j7f4xBcOnlcyXoJ4z92JTluC73n+Gbf1gduLObjWbw==}
+  expo-modules-jsi@59.0.1:
+    resolution: {integrity: sha512-a3NQ08taUY/QKFlClsgi7bxTukHUi8FvZur2f9o+y/N39kQeu3774L56FoY3hKD/KuFs+QC7n8qTJI9YWKc63g==}
     peerDependencies:
       react-native: '*'
 
@@ -2833,15 +2833,15 @@ snapshots:
 
   expect-type@1.4.0: {}
 
-  expo-modules-core@59.0.0(react-native@0.89.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1):
+  expo-modules-core@59.0.1(react-native@0.89.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1):
     dependencies:
-      expo-modules-jsi: 59.0.0(react-native@0.89.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1))
+      expo-modules-jsi: 59.0.1(react-native@0.89.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1))
       expo-modules-macros: 0.48.0
       invariant: 2.2.4
       react: 19.3.1
       react-native: 0.89.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1)
 
-  expo-modules-jsi@59.0.0(react-native@0.89.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1)):
+  expo-modules-jsi@59.0.1(react-native@0.89.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1)):
     dependencies:
       react-native: 0.89.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.1)(supports-color@8.1.1)
 
