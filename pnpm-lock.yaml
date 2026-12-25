@@ -275,8 +275,8 @@ importers:
         specifier: 'catalog:'
         version: 6.3.1(vite@8.4.5(@types/node@26.6.12)(terser@5.51.4))
       expo-modules-core:
-        specifier: ^59.0.5
-        version: 59.0.5(react-native@0.89.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
+        specifier: ^59.0.6
+        version: 59.0.6(react-native@0.89.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
       jsdom:
         specifier: 'catalog:'
         version: 31.3.0
@@ -309,7 +309,7 @@ importers:
     dependencies:
       expo-modules-core:
         specifier: '>=2.0.0'
-        version: 59.0.5(react-native@0.89.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
+        version: 59.0.6(react-native@0.89.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
       react-native:
         specifier: '>=0.73.0'
         version: 0.89.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1)
@@ -450,25 +450,25 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@expo/modules-macros-linux-arm64@0.49.0':
-    resolution: {integrity: sha512-U7PrZ45ES9JowPYAEO3C1bwm342uz6A9HM8hDj7j1QZQ+uKLxu5V8hOIS7uJro4/K1RVkWc3EUx0Lsu3C6Di4Q==}
+  '@expo/modules-macros-linux-arm64@0.50.0':
+    resolution: {integrity: sha512-+9MUBckhe61Ppwj/Q8pNCk3MCgkFd5qDONI8V8VUW1ZFOPEYc4rPJJZrPYQd0niVO1Q0esfLKW3Kvhz7CPBGoA==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@expo/modules-macros-linux-x64@0.49.0':
-    resolution: {integrity: sha512-iZgqvHaGVguoAV2xOzDoWTJt+FYxke9GTPORKD2/iu51kLouWnDx3klKIZib4ctlbYeqDcbQMn7WECMM/PJB1g==}
+  '@expo/modules-macros-linux-x64@0.50.0':
+    resolution: {integrity: sha512-y7plahC0cumCm+e6atc4v5dbEBDki/jSeTBUV10cTpdGvpdEaBYv/jBcTj3vkWimHKQ+29rO1ueCZ32Y+zCyxQ==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@expo/modules-macros-win32-arm64@0.49.0':
-    resolution: {integrity: sha512-SRLsT9HLqP8bwlU3wO7EBHC/oOb7yvQ9aTB74Apbkg1XCFjgNhny5qctkP6+ZFx6QmWw+O5hAmQ2mnqD/E9RUQ==}
+  '@expo/modules-macros-win32-arm64@0.50.0':
+    resolution: {integrity: sha512-2WMepdskS5snPsCeuYhcs0u3r5jY/04AF8kacpcQ1uz1ulr8FVsSVew0YwL/220R+ef3sGE3RScfZJMjGT5T/Q==}
     cpu: [arm64]
     os: [win32]
 
-  '@expo/modules-macros-win32-x64@0.49.0':
-    resolution: {integrity: sha512-YmFq8tHSy9dKV4/xueMaWGTw8BGnV0Nu4dYXaML5FTMbvEpGPVY9+s6eFXSMjt54Tn/bcsuYt84wwB0r3DgsMA==}
+  '@expo/modules-macros-win32-x64@0.50.0':
+    resolution: {integrity: sha512-wA5T/mFot8YuBjfD+sp8HvpGzHx98zh03kVcT+w7He1wh6mH7tXnM8dZ/a8z5tTemiAmOvrzJur5Wv+TRwSWTQ==}
     cpu: [x64]
     os: [win32]
 
@@ -1188,8 +1188,8 @@ packages:
     resolution: {integrity: sha512-KfYbmpRm0VbLjEvVa9yGwCi9GI34xvi7A/HXYWQO65CSD2u3MczUJSuwXKFIxlGsgBQizV9q5J9NHj4VG0n+pA==}
     engines: {node: '>=12.0.0'}
 
-  expo-modules-core@59.0.5:
-    resolution: {integrity: sha512-XNMNS4S6VfywNgzGfS/r13T6ER6SNxIMxYkJpNnf7C/2lbI+B7CYvVV+j9xew8Hxa6j9sH+JDAc+D9K/1VKrhQ==}
+  expo-modules-core@59.0.6:
+    resolution: {integrity: sha512-JE156Uf1Ck72tImjm1MOVqsGeoZTqOQ+OdNAtuW+2z5T/NYza5vG5NEq4oHJLBWulKr60iyO9QjxehSf6BJqjw==}
     peerDependencies:
       react: '*'
       react-native: '*'
@@ -1198,13 +1198,13 @@ packages:
       react-native-worklets:
         optional: true
 
-  expo-modules-jsi@59.0.3:
-    resolution: {integrity: sha512-sgC+eUQtbGeOwMcidPF2dPv8wf4Scic75/GglTMea8WCd1t8YTO6ktn4DTqqWN3DdmXDcsSOkWOpcQRAvvrvVQ==}
+  expo-modules-jsi@59.0.4:
+    resolution: {integrity: sha512-sDbpAbeSHMKg5/5uThdITwBpdyCYeLBoz+cUIYUELeranePGOoxhYSs1qojJMu9aCcJUIpcQ9wnL011X9KbOhg==}
     peerDependencies:
       react-native: '*'
 
-  expo-modules-macros@0.49.0:
-    resolution: {integrity: sha512-srbOPH+BT9BopPTfujBgEFrqdZouQyHMGoqXdcx8oUCdntQDk1OJ/bln57AmGcasJVg9i2B6mt94fBOwpO5+gQ==}
+  expo-modules-macros@0.50.0:
+    resolution: {integrity: sha512-snewcFhAtz/EoyvCOdDU216AKC/Xs5R86iDG29E57G0pmVzWf20MOC77grSCilKsq6Ea8m63hsJYjdHKuwSjyQ==}
     hasBin: true
 
   exponential-backoff@3.1.3:
@@ -2198,16 +2198,16 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@expo/modules-macros-linux-arm64@0.49.0':
+  '@expo/modules-macros-linux-arm64@0.50.0':
     optional: true
 
-  '@expo/modules-macros-linux-x64@0.49.0':
+  '@expo/modules-macros-linux-x64@0.50.0':
     optional: true
 
-  '@expo/modules-macros-win32-arm64@0.49.0':
+  '@expo/modules-macros-win32-arm64@0.50.0':
     optional: true
 
-  '@expo/modules-macros-win32-x64@0.49.0':
+  '@expo/modules-macros-win32-x64@0.50.0':
     optional: true
 
   '@forward-software/react-auth@2.1.0(react@19.3.1)':
@@ -2793,24 +2793,24 @@ snapshots:
 
   expect-type@1.4.0: {}
 
-  expo-modules-core@59.0.5(react-native@0.89.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1):
+  expo-modules-core@59.0.6(react-native@0.89.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))(react@19.3.1):
     dependencies:
-      expo-modules-jsi: 59.0.3(react-native@0.89.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))
-      expo-modules-macros: 0.49.0
+      expo-modules-jsi: 59.0.4(react-native@0.89.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1))
+      expo-modules-macros: 0.50.0
       invariant: 2.2.4
       react: 19.3.1
       react-native: 0.89.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1)
 
-  expo-modules-jsi@59.0.3(react-native@0.89.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1)):
+  expo-modules-jsi@59.0.4(react-native@0.89.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1)):
     dependencies:
       react-native: 0.89.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1)
 
-  expo-modules-macros@0.49.0:
+  expo-modules-macros@0.50.0:
     optionalDependencies:
-      '@expo/modules-macros-linux-arm64': 0.49.0
-      '@expo/modules-macros-linux-x64': 0.49.0
-      '@expo/modules-macros-win32-arm64': 0.49.0
-      '@expo/modules-macros-win32-x64': 0.49.0
+      '@expo/modules-macros-linux-arm64': 0.50.0
+      '@expo/modules-macros-linux-x64': 0.50.0
+      '@expo/modules-macros-win32-arm64': 0.50.0
+      '@expo/modules-macros-win32-x64': 0.50.0
 
   exponential-backoff@3.1.3: {}
 
